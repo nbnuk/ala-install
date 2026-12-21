@@ -39,7 +39,7 @@
             <div class="navbar-header">
                 <div>
                     <a href="${config.ala.baseURL}" class="custom-logo-link navbar-brand" itemprop="url">
-                        <img width="138" height="26" src="${config.headerAndFooter.baseURL.replace('/commonui-bs3-v2','')}/spatial_logo.png"
+                        <img width="148" height="36" src="${config.headerAndFooter.baseURL.replace('/commonui-bs3-v2','')}/spatial_logo.png"
                              class="custom-logo" alt="NBN Atlas spatial portal" itemprop="image"
                         ></a>
                     <!-- end custom logo -->
